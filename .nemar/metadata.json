@@ -1,0 +1,74 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Brooke Staveland": {
+      "orcid": "0000-0001-8002-2821"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.22717455",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000602",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000602",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.17726564",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    }
+  ],
+  "title": "Cortical-limbic circuit dynamics of approach-avoidance conflict: minimally processed SEEG epochs (Staveland et al.; Zenodo 22717455) - private NEMAR copy, derivative",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "78.03 GB (73 files)"
+  ],
+  "formats": [
+    ".csv",
+    ".eeg",
+    ".json",
+    ".py",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Minimally processed stereo-EEG (SEEG/iEEG) epochs from 20 patients performing an approach-avoidance conflict task, accompanying a study of cortical-limbic circuit dynamics in humans. Data were cleaned, filtered, bipolar-referenced and epoched around presentation events, and are provided in BrainVision format with behavioural CSV files. Epochs are long and overlap in time, so the data are discontinuous rather than continuous recordings.",
+  "methods_description": "Intracranial EEG was cleaned, filtered, bipolar-referenced and epoched around each presentation event (16-21 s epochs) by the original authors. Epochs from each release FIF file were concatenated per run and stored as BrainVision float32 with the values preserved exactly. Behavioural data are included as CSV files in sourcedata.",
+  "keywords": [
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "approach-avoidance conflict"
+    },
+    {
+      "term": "limbic system"
+    },
+    {
+      "term": "decision making"
+    },
+    {
+      "term": "epoched data"
+    }
+  ],
+  "source_hash": "100f634bf19b8df019993a00ee0af33dfc0111d6390f5f8fed3a753b77ee1a4b"
+}
