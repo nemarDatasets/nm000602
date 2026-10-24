@@ -1,0 +1,20 @@
+{
+  "TaskName": "approachavoid",
+  "TaskDescription": "Approach-avoidance conflict game (Staveland et al.); epochs time-locked to the presentation event (release file name 'pres-locked'), -4 to 12 s.",
+  "SamplingFrequency": 512.0,
+  "PowerLineFrequency": 60,
+  "SoftwareFilters": {
+    "AuthorsPreprocessing": {
+      "Description": "cleaned, filtered (1-150 Hz per the FIF header), bipolar-referenced and epoched by the authors (record text)"
+    }
+  },
+  "iEEGReference": "bipolar (release labels)",
+  "iEEGGround": "n/a",
+  "iEEGPlacementScheme": "stereotactic depth electrodes",
+  "SEEGChannelCount": 51,
+  "ECOGChannelCount": 0,
+  "TriggerChannelCount": 1,
+  "RecordingType": "epoched",
+  "EpochLength": 16.001953,
+  "RecordingDuration": 3840.46875
+}

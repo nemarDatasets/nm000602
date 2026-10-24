@@ -1,0 +1,27 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	reference	group	status	status_description	description
+STI	TRIG	n/a	n/a	n/a	2000.0	n/a	n/a	good	n/a	release stim channel
+J4-J9	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	J	good	n/a	release channel
+J5-J9	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	J	good	n/a	release channel
+J6-J9	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	J	good	n/a	release channel
+J7-J9	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	J	good	n/a	release channel
+J8-J9	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	J	good	n/a	release channel
+J9-J9	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	J	good	n/a	release channel
+J10-J9	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	J	good	n/a	release channel
+J11-J9	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	J	good	n/a	release channel
+J12-J9	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	J	good	n/a	release channel
+J13-J9	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	J	good	n/a	release channel
+K1-K8	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	K	good	n/a	release channel
+K2-K8	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	K	good	n/a	release channel
+K3-K8	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	K	good	n/a	release channel
+K4-K8	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	K	good	n/a	release channel
+K5-K8	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	K	good	n/a	release channel
+K6-K8	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	K	good	n/a	release channel
+K7-K8	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	K	good	n/a	release channel
+K8-K8	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	K	good	n/a	release channel
+K9-K8	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	K	good	n/a	release channel
+K10-K8	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	K	good	n/a	release channel
+K11-K8	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	K	good	n/a	release channel
+K12-K8	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	K	good	n/a	release channel
+K13-K8	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	K	good	n/a	release channel
+K14-K8	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	K	good	n/a	release channel
+K15-K8	SEEG	n/a	0.0	1000.0	2000.0	white-matter reference (release 'wm' file)	K	good	n/a	release channel

@@ -1,0 +1,16 @@
+{
+  "release_id": {
+    "Description": "patient code in the release"
+  },
+  "runs": {
+    "Description": "acq labels written (bp = main release file; bptmp = release '_tmp' file; wm = release white-matter-referenced file)"
+  },
+  "epoch_signal_s_bp": {
+    "Description": "summed duration of the acq-bp epochs (epochs overlap in time)",
+    "Units": "s"
+  },
+  "unique_time_s": {
+    "Description": "recording time covered by the union of all epoch windows of this participant (overlaps counted once)",
+    "Units": "s"
+  }
+}

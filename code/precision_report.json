@@ -1,0 +1,112 @@
+[
+{
+"stem": "sub-BJH016_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+},
+{
+"stem": "sub-BJH017_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+},
+{
+"stem": "sub-BJH021_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+},
+{
+"stem": "sub-BJH025_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+},
+{
+"stem": "sub-BJH026_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+},
+{
+"stem": "sub-BJH027_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+},
+{
+"stem": "sub-BJH027_task-approachavoid_acq-bptmp_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+},
+{
+"stem": "sub-BJH029_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+},
+{
+"stem": "sub-BJH039_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+},
+{
+"stem": "sub-BJH041_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+},
+{
+"stem": "sub-BJH046_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+},
+{
+"stem": "sub-BJH050_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+},
+{
+"stem": "sub-BJH051_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+},
+{
+"stem": "sub-LL10_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+},
+{
+"stem": "sub-LL12_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+},
+{
+"stem": "sub-LL13_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+},
+{
+"stem": "sub-LL14_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": null,
+"n_values_not_float32_exact": 6254
+},
+{
+"stem": "sub-LL17_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+},
+{
+"stem": "sub-LL19_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": null,
+"n_values_not_float32_exact": 102
+},
+{
+"stem": "sub-SLCH002_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+},
+{
+"stem": "sub-SLCH002_task-approachavoid_acq-wm_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+},
+{
+"stem": "sub-SLCH018_task-approachavoid_acq-bp_ieeg",
+"max_rel_err_f32": 0.0,
+"n_values_not_float32_exact": 0
+}
+]

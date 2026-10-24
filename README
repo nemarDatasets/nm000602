@@ -1,0 +1,32 @@
+# Approach-avoidance conflict: minimally processed SEEG epochs (Staveland et al.) - PRIVATE NEMAR COPY, DERIVATIVE
+
+Private NEMAR copy of Zenodo record 10.5281/zenodo.22717455; do not publish. The record is openly released under CC-BY-4.0 ("Creative Commons Attribution 4.0 International"). This copy was deposited as a PRIVATE, never-published NEMAR dataset by decision of Bruno Aristimunha (October 2026: "push everything to nemar private"; then: preprocessed and epoched time series count). Publication, release or any change of visibility is not authorised for this copy.
+
+## Source and licence
+- Zenodo: Brooke Staveland, "Cortical-limbic circuit dynamics of approach-avoidance conflict in humans: minimally processed
+  data", doi:10.5281/zenodo.22717455 (concept 10.5281/zenodo.17726564). Licence stated by the record: "Creative Commons
+  Attribution 4.0 International" (CC-BY-4.0). Record text: "minimally processed (cleaned, filtered, bipolar-referenced, and
+  epoched) iEEG data files, the localization of the electrodes, and the behavioral data for the Staveland et al Nature
+  Communications paper".
+
+## THESE ARE OVERLAPPING EPOCHS, NOT CONTINUOUS RECORDINGS
+Each run is one release .fif file: its epochs (around each presentation event) concatenated in release order, so the run is
+discontinuous at every epoch boundary (`RecordingType` = epoched). Epochs are long (16-21 s) and consecutive events are only
+seconds apart, so neighbouring epochs OVERLAP in time and the same recording time appears in several epochs. Summed epoch
+duration (acq-bp): 25.3149 h; recording time actually covered (union of all epoch windows per participant, counted
+once): 9.5276 h. Use the second number as the amount of distinct signal.
+
+## Contents
+- 20 participants (`sub-<ID>` = release patient code), 22 runs. `acq-bp` = the main release file per patient;
+  the release also has `BJH027 ..._tmp_ieeg.fif` (written as `acq-bptmp`) and `SLCH002_wm_clean...fif` (white-matter
+  referenced, written as `acq-wm`); both are kept as released and are not counted in the summed epoch time.
+- Values: exactly the stored float32 values of the release FIF epochs (every epoch read back and compared byte for byte via
+  md5; MNE read-back of the first and last epoch). Units are not stated in the release (`n/a`); filter band from the FIF header.
+- `events.tsv`: per epoch an `epoch` row and a `presentation` row at time 0 of the epoch, with the release event sample (in the
+  original recording) and code.
+- Channels: release labels (bipolar pairs; one `STI` stimulus channel typed TRIG). FIF headers carry no measurement date,
+  subject information or experimenter (checked for every file).
+- `sourcedata/zenodo-22717455-behaviour/`: the release behaviour CSV files (for_minimal_upload_behavior.zip; macOS metadata
+  files dropped). Electrode localisations promised by the record text are not in the downloaded files.
+- Related NEMAR dataset: nm000383 (Starkweather et al. 2026, orbitofrontal cortex in approach-avoidance decisions, same lab)
+  holds high-frequency activity (a feature) of 6 patients; it is not the same signal as these voltage epochs.
