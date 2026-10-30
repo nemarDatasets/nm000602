@@ -30,3 +30,8 @@ once): 9.5276 h. Use the second number as the amount of distinct signal.
   files dropped). Electrode localisations promised by the record text are not in the downloaded files.
 - Related NEMAR dataset: nm000383 (Starkweather et al. 2026, orbitofrontal cortex in approach-avoidance decisions, same lab)
   holds high-frequency activity (a feature) of 6 patients; it is not the same signal as these voltage epochs.
+
+## Review notes (Julien Gadonneix report, Oct 2026)
+
+- In LL14 and LL17 the release's behaviour trial numbering diverges from the epochs: 6 epochs in each have no behaviour row
+  (as released).
