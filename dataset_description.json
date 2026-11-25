@@ -1,5 +1,5 @@
 {
-  "Name": "Cortical-limbic circuit dynamics of approach-avoidance conflict: minimally processed SEEG epochs (Staveland et al.; Zenodo 22717455) - private NEMAR copy, derivative",
+  "Name": "Cortical-limbic circuit dynamics of approach-avoidance conflict stereo-EEG epochs",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
@@ -8,7 +8,8 @@
   ],
   "HowToAcknowledge": "Cite the Zenodo record doi:10.5281/zenodo.22717455 (Staveland B) and Staveland et al., 'Cortical-limbic circuit dynamics of approach-avoidance conflict in humans', Nature Communications.",
   "ReferencesAndLinks": [
-    "https://doi.org/10.5281/zenodo.22717455"
+    "https://doi.org/10.5281/zenodo.22717455",
+    "https://doi.org/10.1038/s41467-026-70287-5"
   ],
   "SourceDatasets": [
     {
@@ -25,5 +26,9 @@
       "Name": "dep1023e_conv.py",
       "Description": "Epochs concatenated per release file into BrainVision float32 (stored values exact); behaviour CSV in sourcedata/. Code in code/."
     }
+  ],
+  "Version": "1.0.1",
+  "EthicsApprovals": [
+    "Participating hospital Institutional Review Boards and University of California, Berkeley Institutional Review Board; written informed consent (Staveland et al. 2026, Nature Communications, doi:10.1038/s41467-026-70287-5)."
   ]
 }
