@@ -1,11 +1,38 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Cortical-limbic circuit dynamics of approach-avoidance conflict stereo-EEG epochs",
+  "description": "Minimally processed stereo-EEG (intracranial EEG) epochs from 20 patients performing an approach-avoidance conflict task, released as a BIDS derivative of the Zenodo deposit accompanying Staveland et al. The data were cleaned, filtered, bipolar-referenced and epoched around presentation events. Epochs are long (16-21 s) and consecutive events are only seconds apart, so neighbouring epochs overlap in time and each run is discontinuous at epoch boundaries; the data are not continuous recordings. Summed epoch duration is about 25.3 h, whereas the distinct recording time covered is about 9.5 h. Behavioural CSV files are provided in sourcedata. Electrode localisations mentioned in the original record text are not included in the downloaded files. In participants LL14 and LL17, 6 epochs each have no matching behaviour row because the released behaviour trial numbering diverges from the epochs (kept as released). The dataset supports study of cortical-limbic circuit dynamics underlying approach-avoidance decision-making in humans.",
+  "methods_description": "Intracranial EEG was recorded from patients at participating hospitals. The release FIF epochs were cleaned, filtered and bipolar-referenced, then concatenated per run and written as BrainVision float32 with stored values preserved exactly. Epochs are 16-21 s long around each presentation event, and behavioural CSV files are provided in sourcedata.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Brooke Staveland": {
       "orcid": "0000-0001-8002-2821"
     }
   },
+  "keywords": [
+    {
+      "term": "stereo-EEG"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "approach-avoidance conflict"
+    },
+    {
+      "term": "limbic system"
+    },
+    {
+      "term": "Decision Making",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
+    },
+    {
+      "term": "epoched data"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.22717455",
@@ -26,16 +53,18 @@
       "identifier": "10.5281/zenodo.17726564",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41467-026-70287-5",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Cortical-limbic circuit dynamics of approach-avoidance conflict stereo-EEG epochs",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "78.03 GB (73 files)"
   ],
@@ -43,32 +72,12 @@
     ".csv",
     ".eeg",
     ".json",
+    ".md",
     ".py",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "Minimally processed stereo-EEG (SEEG/iEEG) epochs from 20 patients performing an approach-avoidance conflict task, accompanying a study of cortical-limbic circuit dynamics in humans. Data were cleaned, filtered, bipolar-referenced and epoched around presentation events, and are provided in BrainVision format with behavioural CSV files. Epochs are long and overlap in time, so the data are discontinuous rather than continuous recordings.",
-  "methods_description": "Intracranial EEG was cleaned, filtered, bipolar-referenced and epoched around each presentation event (16-21 s epochs) by the original authors. Epochs from each release FIF file were concatenated per run and stored as BrainVision float32 with the values preserved exactly. Behavioural data are included as CSV files in sourcedata.",
-  "keywords": [
-    {
-      "term": "stereo-EEG"
-    },
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "approach-avoidance conflict"
-    },
-    {
-      "term": "limbic system"
-    },
-    {
-      "term": "decision making"
-    },
-    {
-      "term": "epoched data"
-    }
-  ],
-  "source_hash": "100f634bf19b8df019993a00ee0af33dfc0111d6390f5f8fed3a753b77ee1a4b"
+  "source_hash": "35d572f5294dfa8d59aa440d1e8d74d0042de8c3f854a327e0d9b772c2dd0782"
 }
