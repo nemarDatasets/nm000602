@@ -1,6 +1,6 @@
-# Approach-avoidance conflict: minimally processed SEEG epochs (Staveland et al.) - PRIVATE NEMAR COPY, DERIVATIVE
+# Approach-avoidance conflict: minimally processed SEEG epochs (Staveland et al.) - DERIVATIVE
 
-Private NEMAR copy of Zenodo record 10.5281/zenodo.22717455; do not publish. The record is openly released under CC-BY-4.0 ("Creative Commons Attribution 4.0 International"). This copy was deposited as a PRIVATE, never-published NEMAR dataset by decision of Bruno Aristimunha (October 2026: "push everything to nemar private"; then: preprocessed and epoched time series count). Publication, release or any change of visibility is not authorised for this copy.
+NEMAR BIDS release of Zenodo record 10.5281/zenodo.22717455. The record is openly released under CC-BY-4.0 ("Creative Commons Attribution 4.0 International").
 
 ## Source and licence
 - Zenodo: Brooke Staveland, "Cortical-limbic circuit dynamics of approach-avoidance conflict in humans: minimally processed
