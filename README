@@ -2,6 +2,11 @@
 
 NEMAR BIDS release of Zenodo record 10.5281/zenodo.22717455. The record is openly released under CC-BY-4.0 ("Creative Commons Attribution 4.0 International").
 
+
+## Citation and contact
+
+Brooke Staveland. "Approach-avoidance conflict: minimally processed SEEG epochs (Staveland et al.) - DERIVATIVE". https://zenodo.org/records/22717455. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source and licence
 - Zenodo: Brooke Staveland, "Cortical-limbic circuit dynamics of approach-avoidance conflict in humans: minimally processed
   data", doi:10.5281/zenodo.22717455 (concept 10.5281/zenodo.17726564). Licence stated by the record: "Creative Commons
@@ -39,3 +44,12 @@ once): 9.5276 h. Use the second number as the amount of distinct signal.
 ## Ethics
 
 Participating hospital Institutional Review Boards and University of California, Berkeley Institutional Review Board; written informed consent (Staveland et al. 2026, Nature Communications, doi:10.1038/s41467-026-70287-5).
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: Participating hospital Institutional Review Boards and University of California, Berkeley Institutional Review Board; written informed consent (Staveland et al. 2026, Nature Communications, doi:10.1038/s41467-026-70287-5)..
+
+## At a glance
+
+- 20 participant(s); task(s): approachavoid (conversion is signal-identical; details in Conversion below).
