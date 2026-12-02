@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Cortical-limbic circuit dynamics of approach-avoidance conflict stereo-EEG epochs",
-  "description": "Minimally processed stereo-EEG (intracranial EEG) epochs from 20 patients performing an approach-avoidance conflict task, released as a BIDS derivative of the Zenodo deposit accompanying Staveland et al. The data were cleaned, filtered, bipolar-referenced and epoched around presentation events. Epochs are long (16-21 s) and consecutive events are only seconds apart, so neighbouring epochs overlap in time and each run is discontinuous at epoch boundaries; the data are not continuous recordings. Summed epoch duration is about 25.3 h, whereas the distinct recording time covered is about 9.5 h. Behavioural CSV files are provided in sourcedata. Electrode localisations mentioned in the original record text are not included in the downloaded files. In participants LL14 and LL17, 6 epochs each have no matching behaviour row because the released behaviour trial numbering diverges from the epochs (kept as released). The dataset supports study of cortical-limbic circuit dynamics underlying approach-avoidance decision-making in humans.",
-  "methods_description": "Intracranial EEG was recorded from patients at participating hospitals. The release FIF epochs were cleaned, filtered and bipolar-referenced, then concatenated per run and written as BrainVision float32 with stored values preserved exactly. Epochs are 16-21 s long around each presentation event, and behavioural CSV files are provided in sourcedata.",
+  "title": "Approach-avoidance conflict: minimally processed SEEG epochs (Staveland et al.) - DERIVATIVE",
+  "description": "Minimally processed stereo-EEG (SEEG) epochs from 20 patients performing an approach-avoidance conflict task, converted to BIDS from the Zenodo release accompanying Staveland et al. Data were cleaned, filtered, bipolar-referenced and epoched around presentation events. Epochs are long and overlap in time, so they are not continuous recordings. Behavioural CSV files are included as source data.",
+  "methods_description": "Intracranial EEG data were cleaned, filtered, bipolar-referenced and epoched around presentation events (16-21 s epochs). The original MNE Epochs .fif files were concatenated per release file and stored as BrainVision float32 with exact stored values. Behavioural data are provided as CSV files in sourcedata.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,15 +22,13 @@
       "term": "approach-avoidance conflict"
     },
     {
+      "term": "decision making"
+    },
+    {
       "term": "limbic system"
     },
     {
-      "term": "Decision Making",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
-    },
-    {
-      "term": "epoched data"
+      "term": "prefrontal cortex"
     }
   ],
   "related_identifiers": [
@@ -79,5 +77,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "35d572f5294dfa8d59aa440d1e8d74d0042de8c3f854a327e0d9b772c2dd0782"
+  "source_hash": "4695035334e273975878cadd51f2df25b03fbf7173fabf213aeefb324542520e"
 }
