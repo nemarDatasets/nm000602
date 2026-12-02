@@ -27,7 +27,7 @@
       "Description": "Epochs concatenated per release file into BrainVision float32 (stored values exact); behaviour CSV in sourcedata/. Code in code/."
     }
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "EthicsApprovals": [
     "Participating hospital Institutional Review Boards and University of California, Berkeley Institutional Review Board; written informed consent (Staveland et al. 2026, Nature Communications, doi:10.1038/s41467-026-70287-5)."
   ]
