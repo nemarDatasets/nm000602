@@ -1,12 +1,12 @@
 {
-  "Name": "Approach-avoidance conflict: minimally processed SEEG epochs (Staveland et al.) - DERIVATIVE",
+  "Name": "Cortical-limbic circuit dynamics of approach-avoidance conflict in humans: minimally processed data",
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Brooke Staveland"
   ],
-  "HowToAcknowledge": "Cite the Zenodo record doi:10.5281/zenodo.22717455 (Staveland B) and Staveland et al., 'Cortical-limbic circuit dynamics of approach-avoidance conflict in humans', Nature Communications.",
+  "HowToAcknowledge": "Cite the source Zenodo release: Staveland B. \"Cortical-limbic circuit dynamics of approach-avoidance conflict in humans: minimally processed data\" (version 2), https://doi.org/10.5281/zenodo.22717455; and Staveland et al., 'Cortical-limbic circuit dynamics of approach-avoidance conflict in humans', Nature Communications, https://doi.org/10.1038/s41467-026-70287-5.",
   "ReferencesAndLinks": [
     "https://doi.org/10.5281/zenodo.22717455",
     "https://doi.org/10.1038/s41467-026-70287-5"
@@ -14,7 +14,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.22717455",
-      "URL": "https://zenodo.org/records/22717455"
+      "URL": "https://doi.org/10.5281/zenodo.22717455",
+      "Version": "2"
     }
   ],
   "GeneratedBy": [
@@ -27,8 +28,8 @@
       "Description": "Epochs concatenated per release file into BrainVision float32 (stored values exact); behaviour CSV in sourcedata/. Code in code/."
     }
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "EthicsApprovals": [
-    "Participating hospital Institutional Review Boards and University of California, Berkeley Institutional Review Board; written informed consent (Staveland et al. 2026, Nature Communications, doi:10.1038/s41467-026-70287-5)."
+    "All patients provided written informed consent as part of the research protocol approved by each hospital’s Institutional Review Board and by the University of California, Berkeley."
   ]
 }

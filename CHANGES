@@ -1,3 +1,12 @@
+1.0.4 2026-12-11
+  - Answers NEMAR review UID 223146: Name and README heading now use the exact Zenodo version 2 title "Cortical-limbic circuit dynamics of approach-avoidance conflict in humans: minimally processed data".
+  - SourceDatasets cites 10.5281/zenodo.22717455 with Version 2; README citation now gives the upstream title, not the NEMAR title.
+  - README: new section listing which release files were converted, kept unchanged or omitted.
+  - EthicsApprovals replaced by the verbatim sentence from the Methods of the paper.
+  - README no longer names another NEMAR dataset id.
+  - Added derivatives/neuralreport/ (quality-control summary) and .gitattributes keeping text and HTML files in Git.
+  - No recording changed.
+
 1.0.3 2026-12-02
   - repaired false no-licence boilerplate in README for open SPDX licence.
   - removed dangling Conversion section pointer from README At a glance.

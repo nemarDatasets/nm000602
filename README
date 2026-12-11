@@ -1,11 +1,11 @@
-# Approach-avoidance conflict: minimally processed SEEG epochs (Staveland et al.) - DERIVATIVE
+# Cortical-limbic circuit dynamics of approach-avoidance conflict in humans: minimally processed data
 
-NEMAR BIDS release of Zenodo record 10.5281/zenodo.22717455. The record is openly released under CC-BY-4.0 ("Creative Commons Attribution 4.0 International").
+NEMAR BIDS-iEEG conversion of the minimally processed (cleaned, filtered, bipolar-referenced, epoched) SEEG data in Zenodo record 10.5281/zenodo.22717455 (version 2 of concept 10.5281/zenodo.17726564). This is a derivative (`DatasetType: derivative`): the runs are the authors' processed epochs, not continuous raw recordings. The record is openly released under CC-BY-4.0 ("Creative Commons Attribution 4.0 International").
 
 
 ## Citation and contact
 
-Brooke Staveland. "Approach-avoidance conflict: minimally processed SEEG epochs (Staveland et al.) - DERIVATIVE". https://zenodo.org/records/22717455. This deposit is a signal-identical BIDS conversion of that release.
+Brooke Staveland. "Cortical-limbic circuit dynamics of approach-avoidance conflict in humans: minimally processed data" (Zenodo, version 2). https://doi.org/10.5281/zenodo.22717455. This deposit is a exact-float32 BIDS conversion of the iEEG epochs and behaviour files of that release.
 
 ## Source and licence
 - Zenodo: Brooke Staveland, "Cortical-limbic circuit dynamics of approach-avoidance conflict in humans: minimally processed
@@ -13,6 +13,15 @@ Brooke Staveland. "Approach-avoidance conflict: minimally processed SEEG epochs 
   Attribution 4.0 International" (CC-BY-4.0). Record text: "minimally processed (cleaned, filtered, bipolar-referenced, and
   epoched) iEEG data files, the localization of the electrodes, and the behavioral data for the Staveland et al Nature
   Communications paper".
+
+## Included and omitted upstream material
+
+Zenodo version 2 holds two archives: `minimally_processed_ieeg_data.zip` and `for_minimal_upload_behavior.zip`.
+
+- Included, converted: all 22 MNE Epochs `.fif` files found in `minimally_processed_ieeg_data.zip` (one per patient for 20 patients as `acq-bp`, plus the release's extra `_tmp` file of one patient as `acq-bptmp` and its white-matter-referenced file of another patient as `acq-wm`). Every presentation-locked epoch of every file is kept, in release order (5,603 `acq-bp` epochs; summed epoch duration 25.3149 h, 9.5276 h of distinct recording time).
+- Included, unchanged: the behaviour CSV files of `for_minimal_upload_behavior.zip`, in `sourcedata/zenodo-22717455-behaviour/`. The release has behaviour files for 24 patient codes; 4 of them have no iEEG file in the release, so they have behaviour files but no `sub-` folder.
+- Omitted: macOS metadata entries of the behaviour archive. The electrode localisation files mentioned in the record description are not in either archive, so `*_electrodes.tsv` lists contact names with coordinates `n/a`.
+- Not included: continuous raw recordings, which the release does not contain.
 
 ## THESE ARE OVERLAPPING EPOCHS, NOT CONTINUOUS RECORDINGS
 Each run is one release .fif file: its epochs (around each presentation event) concatenated in release order, so the run is
@@ -33,8 +42,8 @@ once): 9.5276 h. Use the second number as the amount of distinct signal.
   subject information or experimenter (checked for every file).
 - `sourcedata/zenodo-22717455-behaviour/`: the release behaviour CSV files (for_minimal_upload_behavior.zip; macOS metadata
   files dropped). Electrode localisations promised by the record text are not in the downloaded files.
-- Related NEMAR dataset: nm000383 (Starkweather et al. 2026, orbitofrontal cortex in approach-avoidance decisions, same lab)
-  holds high-frequency activity (a feature) of 6 patients; it is not the same signal as these voltage epochs.
+- A separate NEMAR deposit of Starkweather et al. (2026, orbitofrontal cortex in approach-avoidance decisions, same lab)
+  holds high-frequency activity (a derived feature) of 6 patients; it is not the same signal as these voltage epochs.
 
 ## Review notes (Julien Gadonneix report, Oct 2026)
 
@@ -43,13 +52,13 @@ once): 9.5276 h. Use the second number as the amount of distinct signal.
 
 ## Ethics
 
-Participating hospital Institutional Review Boards and University of California, Berkeley Institutional Review Board; written informed consent (Staveland et al. 2026, Nature Communications, doi:10.1038/s41467-026-70287-5).
+"All patients provided written informed consent as part of the research protocol approved by each hospital’s Institutional Review Board and by the University of California, Berkeley." (verbatim, Methods of Staveland et al. (2026), Nature Communications, https://doi.org/10.1038/s41467-026-70287-5).
 
-## Licence and ethics status (2026-12-02)
+## Licence and ethics status (2026-12-11)
 
 - Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: Participating hospital Institutional Review Boards and University of California, Berkeley Institutional Review Board; written informed consent (Staveland et al. 2026, Nature Communications, doi:10.1038/s41467-026-70287-5)..
+- Ethics approvals recorded in dataset_description.json: the verbatim sentence quoted above, from Staveland et al. (2026), Nature Communications, https://doi.org/10.1038/s41467-026-70287-5.
 
 ## At a glance
 
-- 20 participant(s); task(s): approachavoid (conversion is signal-identical).
+- 20 participant(s); task(s): approachavoid (stored float32 epoch values preserved byte-for-byte).

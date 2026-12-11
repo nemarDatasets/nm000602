@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Approach-avoidance conflict: minimally processed SEEG epochs (Staveland et al.) - DERIVATIVE",
+  "title": "Cortical-limbic circuit dynamics of approach-avoidance conflict in humans: minimally processed data",
   "description": "Minimally processed stereo-EEG (sEEG) epochs from 20 epilepsy patients performing an approach-avoidance conflict task, converted to BIDS from the Zenodo release accompanying Staveland et al. The data are cleaned, filtered, bipolar-referenced and epoched around presentation events. They are stored as BrainVision float32 files with behavioural CSV files in sourcedata. Epochs are long and overlap in time, so the runs are discontinuous rather than continuous recordings.",
   "methods_description": "Intracranial EEG was recorded from patients at participating hospitals. The release data were cleaned, filtered, bipolar-referenced and epoched around each presentation event, with epochs of 16-21 s. Epochs were concatenated per release file and written as BrainVision float32 values identical to the stored FIF values. Behavioural data are provided as CSV files.",
   "license": "CC-BY-4.0",
