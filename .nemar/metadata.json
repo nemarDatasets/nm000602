@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cortical-limbic circuit dynamics of approach-avoidance conflict in humans: minimally processed data",
-  "description": "Minimally processed stereo-EEG (sEEG) epochs from 20 epilepsy patients performing an approach-avoidance conflict task, converted to BIDS from the Zenodo release accompanying Staveland et al. The data are cleaned, filtered, bipolar-referenced and epoched around presentation events. They are stored as BrainVision float32 files with behavioural CSV files in sourcedata. Epochs are long and overlap in time, so the runs are discontinuous rather than continuous recordings.",
-  "methods_description": "Intracranial EEG was recorded from patients at participating hospitals. The release data were cleaned, filtered, bipolar-referenced and epoched around each presentation event, with epochs of 16-21 s. Epochs were concatenated per release file and written as BrainVision float32 values identical to the stored FIF values. Behavioural data are provided as CSV files.",
+  "description": "This dataset is a BIDS iEEG conversion of minimally processed stereo-EEG (SEEG) epochs from 20 patients performing an approach-avoidance conflict task. The data were cleaned, filtered, bipolar-referenced and epoched around presentation events by the original authors. The dataset accompanies a study of cortical-limbic circuit dynamics underlying approach-avoidance conflict in humans. Epochs overlap in time and are not continuous recordings, and behavioural CSV files are provided in sourcedata.",
+  "methods_description": "Intracranial SEEG recordings from patients with implanted electrodes were cleaned, filtered, bipolar-referenced and epoched around presentation events (epochs of 16-21 s). The MNE Epochs .fif files were converted to BrainVision float32 with the stored values preserved exactly. Behavioural data are included as CSV files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -13,19 +13,19 @@
   },
   "keywords": [
     {
-      "term": "stereo-EEG"
+      "term": "intracranial EEG"
     },
     {
-      "term": "intracranial EEG"
+      "term": "stereo-EEG"
     },
     {
       "term": "approach-avoidance conflict"
     },
     {
-      "term": "decision making"
+      "term": "limbic system"
     },
     {
-      "term": "limbic system"
+      "term": "decision making"
     },
     {
       "term": "epoched data"
@@ -69,6 +69,7 @@
   "formats": [
     ".csv",
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".py",
@@ -77,5 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "c958853c2ed349dfa310cac974721af149f74bdc3f226df4bd287ac1eee5616b"
+  "source_hash": "e2211c05fb81b528b77996dada886c8ad118412e074e0875290ecf1e72659de1"
 }
