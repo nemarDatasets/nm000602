@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cortical-limbic circuit dynamics of approach-avoidance conflict in humans: minimally processed data",
-  "description": "This dataset is a BIDS iEEG conversion of minimally processed stereo-EEG (SEEG) epochs from 20 patients performing an approach-avoidance conflict task. The data were cleaned, filtered, bipolar-referenced and epoched around presentation events by the original authors. The dataset accompanies a study of cortical-limbic circuit dynamics underlying approach-avoidance conflict in humans. Epochs overlap in time and are not continuous recordings, and behavioural CSV files are provided in sourcedata.",
-  "methods_description": "Intracranial SEEG recordings from patients with implanted electrodes were cleaned, filtered, bipolar-referenced and epoched around presentation events (epochs of 16-21 s). The MNE Epochs .fif files were converted to BrainVision float32 with the stored values preserved exactly. Behavioural data are included as CSV files.",
+  "description": "Minimally processed stereoelectroencephalography (SEEG) epochs from 20 epilepsy patients performing an approach-avoidance conflict task, converted to BIDS-iEEG from a Zenodo release. The data are cleaned, filtered, bipolar-referenced epochs around each presentation event, with accompanying behavioural files. They support investigation of cortical-limbic circuit dynamics underlying approach-avoidance decisions.",
+  "methods_description": "Intracranial SEEG recordings were cleaned, filtered, bipolar-referenced and epoched around presentation events by the original authors. MNE Epochs .fif files were concatenated per release file and stored as BrainVision float32 with exact values preserved. Epochs are long (16-21 s) and overlap in time. Behavioural CSV files are provided in sourcedata.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -16,7 +16,7 @@
       "term": "intracranial EEG"
     },
     {
-      "term": "stereo-EEG"
+      "term": "stereoelectroencephalography"
     },
     {
       "term": "approach-avoidance conflict"
@@ -28,7 +28,7 @@
       "term": "decision making"
     },
     {
-      "term": "epoched data"
+      "term": "epilepsy"
     }
   ],
   "related_identifiers": [
@@ -78,5 +78,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e2211c05fb81b528b77996dada886c8ad118412e074e0875290ecf1e72659de1"
+  "source_hash": "50bd3b746ab3db5ae5d8164ed8415c42cad09cf8a075d163bfc29fc26ecdc9bb"
 }
